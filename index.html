@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>OpenBook Library – Famous Books & Search</title>
+
+  <meta name="description" content="OpenBook Library showcases 20 famous books with covers, authors, and genres. Search millions of books worldwide.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0f172a">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: linear-gradient(135deg, #f0f4f8, #e2e8f0);
+      color: #0f172a;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #f8fafc;
+      padding: 32px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2.2rem; }
+    header p { margin-top: 8px; opacity: 0.9; }
+
+    main { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+    h2.section-title { margin-top: 40px; font-size: 1.6rem; }
+
+    input {
+      width: 100%;
+      padding: 14px 16px;
+      font-size: 16px;
+      border-radius: 10px;
+      border: 1px solid #cbd5f5;
+      margin-top: 20px;
+      background: white;
+    }
+
+    .book {
+      display: flex;
+      gap: 18px;
+      background: #ffffff;
+      padding: 18px;
+      border-radius: 14px;
+      margin-top: 20px;
+      box-shadow: 0 10px 25px rgba(15,23,42,0.08);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .book:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 35px rgba(15,23,42,0.15);
+    }
+
+    .book img { width: 90px; border-radius: 8px; }
+    .book-info h3 { margin: 0 0 6px; }
+    .book-info p { margin: 4px 0; color: #334155; font-size: 0.95rem; }
+
+    footer {
+      margin-top: 60px;
+      padding: 20px;
+      text-align: center;
+      background: #f1f5f9;
+      color: #475569;
+      font-size: 0.9rem;
+    }
+
+    /* Pastel backgrounds for variety */
+    .book:nth-child(odd) { background: #fff3e0; }
+    .book:nth-child(even) { background: #e0f7fa; }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>📚 OpenBook Library</h1>
+  <p>Explore 20 Famous Books & Search Millions Online</p>
+</header>
+
+<main>
+
+<h2 class="section-title">🌟 20 Famous Books</h2>
+
+<div class="book"><img src="https://covers.openlibrary.org/b/id/8231856-M.jpg" alt="Harry Potter"><div class="book-info"><h3>Harry Potter</h3><p><strong>Author:</strong> J. K. Rowling</p><p><strong>Genre:</strong> Fantasy</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/10523338-M.jpg" alt="Atomic Habits"><div class="book-info"><h3>Atomic Habits</h3><p><strong>Author:</strong> James Clear</p><p><strong>Genre:</strong> Self-Help</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/7222246-M.jpg" alt="The Alchemist"><div class="book-info"><h3>The Alchemist</h3><p><strong>Author:</strong> Paulo Coelho</p><p><strong>Genre:</strong> Fiction</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/6979861-M.jpg" alt="Lord of the Rings"><div class="book-info"><h3>Lord of the Rings</h3><p><strong>Author:</strong> J. R. R. Tolkien</p><p><strong>Genre:</strong> Fantasy</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/11107405-M.jpg" alt="Pride and Prejudice"><div class="book-info"><h3>Pride and Prejudice</h3><p><strong>Author:</strong> Jane Austen</p><p><strong>Genre:</strong> Romance</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/10590338-M.jpg" alt="To Kill a Mockingbird"><div class="book-info"><h3>To Kill a Mockingbird</h3><p><strong>Author:</strong> Harper Lee</p><p><strong>Genre:</strong> Fiction</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/10230223-M.jpg" alt="1984"><div class="book-info"><h3>1984</h3><p><strong>Author:</strong> George Orwell</p><p><strong>Genre:</strong> Dystopian</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/8225631-M.jpg" alt="The Great Gatsby"><div class="book-info"><h3>The Great Gatsby</h3><p><strong>Author:</strong> F. Scott Fitzgerald</p><p><strong>Genre:</strong> Fiction</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/8265264-M.jpg" alt="The Catcher in the Rye"><div class="book-info"><h3>The Catcher in the Rye</h3><p><strong>Author:</strong> J. D. Salinger</p><p><strong>Genre:</strong> Fiction</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/8231993-M.jpg" alt="The Hobbit"><div class="book-info"><h3>The Hobbit</h3><p><strong>Author:</strong> J. R. R. Tolkien</p><p><strong>Genre:</strong> Fantasy</p></div></div>
+
+<div class="book"><img src="https://covers.openlibrary.org/b/id/10217160-M.jpg" alt="Thinking, Fast and Slow"><div class="book-info"><h3>Thinking, Fast and Slow</h3><p><strong>Author:</strong> Daniel Kahneman</p><p><strong>Genre:</strong> Psychology</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/10909217-M.jpg" alt="Sapiens"><div class="book-info"><h3>Sapiens</h3><p><strong>Author:</strong> Yuval Noah Harari</p><p><strong>Genre:</strong> History</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/10590534-M.jpg" alt="The Power of Habit"><div class="book-info"><h3>The Power of Habit</h3><p><strong>Author:</strong> Charles Duhigg</p><p><strong>Genre:</strong> Self-Help</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/8234906-M.jpg" alt="The Da Vinci Code"><div class="book-info"><h3>The Da Vinci Code</h3><p><strong>Author:</strong> Dan Brown</p><p><strong>Genre:</strong> Thriller</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/8225690-M.jpg" alt="The Kite Runner"><div class="book-info"><h3>The Kite Runner</h3><p><strong>Author:</strong> Khaled Hosseini</p><p><strong>Genre:</strong> Fiction</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/8235073-M.jpg" alt="The Book Thief"><div class="book-info"><h3>The Book Thief</h3><p><strong>Author:</strong> Markus Zusak</p><p><strong>Genre:</strong> Historical Fiction</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/8265353-M.jpg" alt="Moby Dick"><div class="book-info"><h3>Moby Dick</h3><p><strong>Author:</strong> Herman Melville</p><p><strong>Genre:</strong> Fiction</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/8235101-M.jpg" alt="Les Misérables"><div class="book-info"><h3>Les Misérables</h3><p><strong>Author:</strong> Victor Hugo</p><p><strong>Genre:</strong> Historical Fiction</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/8235157-M.jpg" alt="War and Peace"><div class="book-info"><h3>War and Peace</h3><p><strong>Author:</strong> Leo Tolstoy</p><p><strong>Genre:</strong> Historical Fiction</p></div></div>
+<div class="book"><img src="https://covers.openlibrary.org/b/id/8235215-M.jpg" alt="Crime and Punishment"><div class="book-info"><h3>Crime and Punishment</h3><p><strong>Author:</strong> Fyodor Dostoevsky</p><p><strong>Genre:</strong> Fiction</p></div></div>
+
+<h2 class="section-title">🔍 Search Any Book</h2>
+<input type="text" id="search" placeholder="Type a book name and press Enter">
+<section id="book-list"></section>
+
+</main>
+
+<footer>© 2026 OpenBook Library · Powered by Open Library</footer>
+
+<script>
+const searchInput = document.getElementById("search");
+const bookList = document.getElementById("book-list");
+
+async function searchBooks(query) {
+  bookList.innerHTML = "<p>Searching books…</p>";
+  try {
+    const res = await fetch(`https://openlibrary.org/search.json?q=${encodeURIComponent(query)}`);
+    const data = await res.json();
+    displayBooks(data.docs.slice(0, 10));
+  } catch {
+    bookList.innerHTML = "<p>Unable to load books.</p>";
+  }
+}
+
+function displayBooks(books) {
+  bookList.innerHTML = "";
+  if (!books.length) {
+    bookList.innerHTML = "<p>No books found.</p>";
+    return;
+  }
+  books.forEach(book => {
+    const cover = book.cover_i ? `https://covers.openlibrary.org/b/id/${book.cover_i}-M.jpg` : "https://via.placeholder.com/90x130?text=No+Cover";
+    const div = document.createElement("div");
+    div.className = "book";
+    div.innerHTML = `
+      <img src="${cover}" alt="Book cover">
+      <div class="book-info">
+        <h3>${book.title}</h3>
+        <p><strong>Author:</strong> ${book.author_name ? book.author_name.join(", ") : "Unknown"}</p>
+        <p><strong>First Published:</strong> ${book.first_publish_year || "N/A"}</p>
+      </div>
+    `;
+    bookList.appendChild(div);
+  });
+}
+
+searchInput.addEventListener("keydown", e => {
+  if (e.key === "Enter" && searchInput.value.trim()) {
+    searchBooks(searchInput.value.trim());
+  }
+});
+</script>
+
+</body>
+</html>
